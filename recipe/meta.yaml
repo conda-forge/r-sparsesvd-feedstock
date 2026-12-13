@@ -3,7 +3,7 @@
 
 package:
   name: r-sparsesvd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 49f234fb3b31caabc1425e62d7ff88c57bd72e51eec1f6170a905d296c292363
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
